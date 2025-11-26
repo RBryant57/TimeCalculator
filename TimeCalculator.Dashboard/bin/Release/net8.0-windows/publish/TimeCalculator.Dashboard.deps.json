@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "TimeCalculator.Dashboard/2.1.0.0": {
+        "dependencies": {
+          "TimeCalculator.Core": "2.1.0"
+        },
+        "runtime": {
+          "TimeCalculator.Dashboard.dll": {}
+        }
+      },
+      "TimeCalculator.Core/2.1.0": {
+        "runtime": {
+          "TimeCalculator.Core.dll": {
+            "assemblyVersion": "2.1.0.0",
+            "fileVersion": "2.1.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TimeCalculator.Dashboard/2.1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "TimeCalculator.Core/2.1.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

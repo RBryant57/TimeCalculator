@@ -1,9 +1,8 @@
-using System;
-using System.Collections.Generic;
+using local.yellowvcaddis.TimeCalculator.Core.Constants;
 using System.Text;
 using System.Text.RegularExpressions;
 
-namespace local.YellowCaddis.TimeCalculator.Core
+namespace local.yellowcaddis.TimeCalculator.Core
 {
     /// <summary>
     /// This class contains the logic for doing time math.
@@ -92,7 +91,7 @@ namespace local.YellowCaddis.TimeCalculator.Core
             elapsed = new DateTime(Math.Abs((end - start).Ticks));
 
             // Difference is less than 1 hour
-            if (Math.Abs((end - start).Ticks) < Constants.Constants.HOURTICKS)
+            if (Math.Abs((end - start).Ticks) < Constants.HOURTICKS)
                 result.Append("00:");
             else
             {

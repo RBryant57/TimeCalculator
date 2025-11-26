@@ -1,9 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-
-namespace local.YellowCaddis.TimeCalculator.Core.Constants
+﻿namespace local.yellowvcaddis.TimeCalculator.Core.Constants
 {
     /// <summary>
     /// This class holds constants needed by the application.
@@ -16,4 +11,5 @@ namespace local.YellowCaddis.TimeCalculator.Core.Constants
         public const long HOURTICKS = 36000000000;
         public const long TWELVEHOURTICKS = 43200000000;
     }
+
 }

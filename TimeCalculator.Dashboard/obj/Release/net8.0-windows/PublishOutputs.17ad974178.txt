@@ -1,0 +1,8 @@
+C:\YellowCaddisDevelopment\YCDProjects\YCDComponents\TimeCalculator\TimeCalculator.Dashboard\bin\Release\net8.0-windows\publish\TimeCalculator.Dashboard.exe
+C:\YellowCaddisDevelopment\YCDProjects\YCDComponents\TimeCalculator\TimeCalculator.Dashboard\bin\Release\net8.0-windows\publish\TimeCalculator.Dashboard.dll
+C:\YellowCaddisDevelopment\YCDProjects\YCDComponents\TimeCalculator\TimeCalculator.Dashboard\bin\Release\net8.0-windows\publish\TimeCalculator.Dashboard.deps.json
+C:\YellowCaddisDevelopment\YCDProjects\YCDComponents\TimeCalculator\TimeCalculator.Dashboard\bin\Release\net8.0-windows\publish\TimeCalculator.Dashboard.runtimeconfig.json
+C:\YellowCaddisDevelopment\YCDProjects\YCDComponents\TimeCalculator\TimeCalculator.Dashboard\bin\Release\net8.0-windows\publish\TimeCalculator.Dashboard.dll.config
+C:\YellowCaddisDevelopment\YCDProjects\YCDComponents\TimeCalculator\TimeCalculator.Dashboard\bin\Release\net8.0-windows\publish\TimeCalculator.Dashboard.pdb
+C:\YellowCaddisDevelopment\YCDProjects\YCDComponents\TimeCalculator\TimeCalculator.Dashboard\bin\Release\net8.0-windows\publish\TimeCalculator.Core.dll
+C:\YellowCaddisDevelopment\YCDProjects\YCDComponents\TimeCalculator\TimeCalculator.Dashboard\bin\Release\net8.0-windows\publish\TimeCalculator.Core.pdb
